@@ -1,0 +1,127 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        /* Типові селектори для заголовків та абзаців */
+        h1 {
+            font-size: 32px;
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Класовий селектор для розділу "Контакти" */
+        .contact {
+            background-color: #c4b5a0;
+            padding: 40px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 2px solid #a89682;
+        }
+
+        .contact-card {
+            background-color: #d4c4b0;
+            border: 3px solid #333;
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            background-color: #e8ddd0;
+            border: 2px solid #333;
+            border-radius: 8px;
+            padding: 30px 20px;
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #c4b5a0;
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: #c4b5a0;
+            border: 2px solid #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon svg {
+            width: 25px;
+            height: 25px;
+            fill: #333;
+        }
+
+        .contact-details {
+            flex: 1;
+        }
+
+        .contact-details h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .contact-details p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .contact-footer {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .send-btn {
+            background-color: #e8ddd0;
+            border: 2px solid #333;
+            border-radius: 20px;
+            padding: 12px 40px;
+            font-size: 14px;
+            cursor: pointer;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .send-btn:hover {
+            background-color: #d4c4b0;
+        }
+    
