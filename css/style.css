@@ -47,7 +47,7 @@ h2 {
 
 }
 h1{
-    front-size: 32px;
+    font-size: 32px;
     color: #333;
     text-alight: center;
     margin-bottom: 15px;
@@ -264,11 +264,11 @@ p {
     margin: 0 auto;
 }
 .contact-info {
-    margin-bottom: 30 px;
+    margin-bottom: 30px;
 }
 .contact-item {
     display: flex;
-    align-items: centter;
+    align-items: center;
     gap: 20px;
     background-color: #f5f0e8;
     border: 2px solid #333;
@@ -285,7 +285,7 @@ p {
      border-radius: 50%;
      display: flex;
      align-items: center;
-    justify-content: center;
+     justify-content: center;
      flex-shrink: 0;
  }
 .contact-icon svg {
