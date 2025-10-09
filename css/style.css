@@ -44,6 +44,13 @@ h2 {
     font-size: 24px;
     color: #333;
     margin-bottom: 15px;
+
+}
+h1{
+    front-size: 32px;
+    color: #333;
+    text-alight: center;
+    margin-bottom: 15px;
 }
 
 p {
@@ -179,23 +186,6 @@ p {
     border: 2px solid #9d8c76;
 }
 
-.contact {
-    background-color: #c4b5a0;
-    padding: 40px;
-    margin: 20px 0;
-    border-radius: 10px;
-    border: 2px solid #a89682;
-}
-
-
-.projects {
-    background-color: #b8a994;
-    padding: 40px;
-    margin: 20px 0;
-    border-radius: 10px;
-    border: 2px solid #9d8c76;
-}
-
 .project-card {
     background-color: #d4c4b0;
     border: 3px solid #333;
@@ -230,14 +220,17 @@ p {
     justify-content: center;
 }
 
-.project-icon svg {
+.project-icon img {
     width: 40px;
     height: 40px;
-    fill: #333;
+    object-fit: contain;
 }
 
 .project-footer {
     text-align: center;
+}
+.project-footer p {
+    margin-bottom: 8px;
 }
 
 .view-btn {
@@ -254,4 +247,88 @@ p {
 
 .view-btn:hover {
     background-color: #d4c4b0;
+}
+.contact {
+    background-color: #c4b5a0;
+    padding: 40px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 2px solid #a89682;
+}
+.contact-card {
+    background-color: #d4c4b0;
+    border: 3px solid #333;
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+.contact-info {
+    margin-bottom: 30 px;
+}
+.contact-item {
+    display: flex;
+    align-items: centter;
+    gap: 20px;
+    background-color: #f5f0e8;
+    border: 2px solid #333;
+    border-radius: 8px; 
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+ .contact-icon {
+     width: 50px;
+     height: 50px;
+     background-color: #e8ddd0;
+     border: 2px solid #333;
+     border-radius: 50%;
+     display: flex;
+     align-items: center;
+    justify-content: center;
+     flex-shrink: 0;
+ }
+.contact-icon svg {
+    width: 25px;
+    height: 25px;
+    fill: #333;
+ }
+
+.contact-details h3 {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+.contact-details p {
+    font-size: 14px;
+    color: #666;
+}
+.contact-footer {
+    text-align: center;
+}
+
+.contact-footer p {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.send-btn {
+    background-color: #e8ddd0;
+    border: 2px solid #333;
+    border-radius: 20px;
+    padding: 12px 40px;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.send-btn:hover {
+    background-color: #d4c4b0;
+}
+
+.header-photo {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 30px;
 }
